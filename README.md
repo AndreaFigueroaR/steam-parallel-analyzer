@@ -11,9 +11,6 @@ El procesamiento sigue el modelo **fork-join** sobre [Rayon](https://github.com/
 Cada worker acumula resultados parciales sin locks ni estado compartido, y los parciales se
 fusionan en árbol al final. El resultado se exporta a JSON y, opcionalmente, a gráficos SVG.
 
-> Trabajo práctico 1 de Programación Concurrente (FIUBA, 1C 2025).
-> Enunciado: <https://concurrentes-fiuba.github.io/2025_1C_tp1.html>
-
 ---
 
 ## Arquitectura y concurrencia
